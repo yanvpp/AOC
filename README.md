@@ -18,9 +18,17 @@ Repositório destinado às atividadades realizadas na disciplina de Arquitetura 
 ## Provas
 
 - [AI1](provas/av1) - Arquitetura e organização de computadores
-- [AP2 - Parte 1](provas/av2-1) - Região de memória de dados
-- [AP2 - Parte 2](provas/av2-2) - GPIO e interrupções
-- [AP2 - Parte 3](provas/av2-3) - Temporizador contador
+- [AP1](provas/ap1_corrigida.asm) - Região de memória de dados
+- [AP2](provas/ap2) - GPIO e interrupções
+- [AP3](provas/ap3_corrigida.asm) - Temporizador contador
+
+## Revisão do semestre
+- [GPIO - 7 - ex 2](materiais/revisao/pisca_led_com_delay_programavel.asm) - Pisca LED com delay programável, sem botão
+- [GPIO - 8 - ex 3](materiais/revisao/botao_acende_led.asm) - Lendo um botão para acender/apagar um LED
+- [Interrupção - 8 - ex 1](materiais/revisao/botao_acende_led_interrupcao_int0.asm) - Botão para apagar/acender um LED na interrupção INT0
+- [Interrupção - 8 - ex 2](materiais/revisao/botao_acende_led_interrupcao_int1.asm) - Botão para apagar/acender um LED na interrupção INT1
+- [Temporizador/Contador - 6 - ex1](materiais/revisao/pisca_led_com_tc0.asm) - Pisca LED com TC/0
+
 
 ## Materiais
 - [Datasheet Assembly](materiais/slides/prova_02/datasheet_ATMega328P.pdf)
